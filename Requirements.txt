@@ -3,3 +3,5 @@ SQLAlchemy
 db-sqlite3
 ipython-sql
 mysql-connector-python
+cryptography
+pymysql
